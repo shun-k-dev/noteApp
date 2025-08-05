@@ -1,0 +1,13 @@
+export interface Note {
+  id: string;
+  title: string;
+  content: string;
+  createdAt: Date;
+  updatedAt: Date;
+}
+
+export type RootStackParamList = {
+  Home: undefined;
+  AddNote: undefined;
+  NoteDetail: { noteId: string };
+}; 
