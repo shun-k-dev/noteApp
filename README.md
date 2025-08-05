@@ -199,6 +199,6 @@ eas build --platform all
 
 ---
 
-**開発者**: [Your Name]
+**開発者**: Shun
 **バージョン**: 1.0.0
 **最終更新**: 2024年 
